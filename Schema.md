@@ -34,7 +34,7 @@
 | created_at  | datetime | not null                       |
 
 ## `user_bills`
-A join table, but not just a join table: this is where you can assign users to a bill and say what amount they are responsible for. I'm guessing the calculations will occur somewhere else, and we'll want to store the total amount they owe to this table.
+A join table, but not just a join table: this is where you can assign users to a bill and say what amount they are responsible for. I'm guessing the calculations will occur somewhere else, and we'll want to store the total amount they owe for a particular bill_id to this table.
 
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
