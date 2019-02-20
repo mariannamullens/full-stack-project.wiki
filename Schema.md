@@ -18,5 +18,17 @@
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
-| user_id     | string   | not null, indexed, foreign key |
-| friend_id   | string   | not null, indexed, foreign key |
+| user_id     | integer  | not null, indexed, foreign key |
+| friend_id   | integer  | not null, indexed, foreign key |
+
+## `bills`
+
+| column name | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| creator_id  | integer  | not null, indexed, foreign key |
+| description | string   | not null                       |
+| amount      | float    | not null                       |
+| image       | string   |                                |
+| note        | string   |                                |
+| created_at  | datetime | not null                       |
