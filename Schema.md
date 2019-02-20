@@ -42,3 +42,22 @@ A join table, but not just a join table: this is where you can assign users to a
 | user_id     | integer  | not null, indexed, foreign key |
 | bill_id     | integer  | not null, indexed, foreign key |
 | amount      | float    | not null                       |
+
+## `payments`
+Because payments are independent of individual bills (as far as I can tell), I'm guessing payments should live in a separate table.
+
+| column name | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| payer_id    | integer  | not null, indexed, foreign key |
+| receiver_id | integer  | not null, indexed, foreign key |
+| amount      | float    | not null                       |
+
+## `comments`
+
+| column name | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| creator_id  | integer  | not null, indexed, foreign key |
+| body        | string   | not null                       |
+| created_at  | datetime | not null                       |
