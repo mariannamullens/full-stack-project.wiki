@@ -5,7 +5,7 @@
     },
     friends: {},
     bills: {},
-    userBills: {},
+    userBillShares: {},
     payments: {},
     comments: {}
   },
