@@ -16,5 +16,3 @@
   session: {}
 }
 ```
-
-not some state
