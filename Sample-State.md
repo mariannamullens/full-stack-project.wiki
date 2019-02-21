@@ -43,7 +43,7 @@
         id: 2,
         creatorId: 2,
         description: "decorative air holders",
-        note: "for 100 episodes and the emmy...magazine cover story",
+        note: "for 100 episodes and an emmy...magazine cover story",
         payerId: 2,
         amount: 30.00
       }
