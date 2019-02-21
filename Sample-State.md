@@ -2,7 +2,12 @@
 {
   entities: {
     users: {
-    }
+    },
+    friends: {},
+    bills: {},
+    userBills: {},
+    payments: {},
+    comments: {}
   },
   ui: {
   },
