@@ -1,6 +1,7 @@
 # Database Schema
 
 ## `users`
+Question before I begin: should image URL be a stretch goal, and will I have to host it somewhere else?
 
 | column name     | datatype | details                     |
 |-----------------|----------|-----------------------------|
@@ -22,36 +23,37 @@
 | friend_id   | integer  | not null, indexed, foreign key |
 
 ## `bills`
+As a starting point, will only allow one user to be the original payer of the bill. A stretch feature will be multiple payers. I'm guessing receipt image might be a stretch feature.
 
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
 | creator_id  | integer  | not null, indexed, foreign key |
 | description | string   | not null                       |
-| amount      | float    | not null                       |
 | image       | string   |                                |
 | note        | string   |                                |
-| created_at  | datetime | not null                       |
+| payer_id | integer | not null, indexed, foreign key |
+| amount | decimal | not null |
 
-## `user_bills`
-A join table, but not just a join table: this is where you can assign users to a bill and say what amount they are responsible for. I'm guessing the calculations will occur somewhere else, and we'll want to store the total amount they owe for a particular bill_id to this table.
+## `user_bill_shares`
+Amount a user owes for a bill.
 
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
 | user_id     | integer  | not null, indexed, foreign key |
 | bill_id     | integer  | not null, indexed, foreign key |
-| amount      | float    | not null                       |
+| amount      | decimal    | not null                       |
 
 ## `payments`
-Because payments are independent of individual bills (as far as I can tell), I'm guessing payments should live in a separate table.
+Is this fake checkout? If so, it's a stretch feature.
 
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
 | payer_id    | integer  | not null, indexed, foreign key |
 | receiver_id | integer  | not null, indexed, foreign key |
-| amount      | float    | not null                       |
+| amount      | decimal    | not null                       |
 
 ## `comments`
 
