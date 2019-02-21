@@ -1,1 +1,3 @@
-Welcome to the full-stack-project wiki!
+Contents:
+
+* [Schema](https://github.com/mariannamullens/full-stack-project/wiki/Schema)
