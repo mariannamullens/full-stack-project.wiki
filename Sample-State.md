@@ -21,61 +21,77 @@
     friends: {
       1: {
         id: 1,
-        user_id: 2,
-        friend_id: 1
+        userId: 2,
+        friendId: 1
       },
       2: {
         id: 2,
-        user_id: 1,
-        friend_id: 3
+        userId: 1,
+        friendId: 3
       },
     },
     bills: {
       1: {
         id: 1,
-        creator_id: 1,
+        creatorId: 1,
         description: "carp po boy with extra chuckle",
         note: null,
-        payer_id: 2,
+        payerId: 2,
         amount: 15.00
       },
       2: {
         id: 2,
-        creator_id: 2,
+        creatorId: 2,
         description: "decorative air holders",
         note: "for 100 episodes and the emmy...magazine cover story",
-        payer_id: 2,
+        payerId: 2,
         amount: 30.00
       }
     userBillShares: {
       1: {
         id: 1,
-        bill_id: 1,
-        user_id: 1,
+        billId: 1,
+        userId: 1,
         amount: 7.50
       },
       2: {
         id: 2,
-        bill_id: 1,
-        user_id: 2,
+        billId: 1,
+        userId: 2,
         amount: 7.50
       }
     },
     payments: {
-      1: {},
-      2: {},
-      3: {}
+      1: {
+        id: 1,
+        payerId: 1,
+        receiverId: 2,
+        amount: 1.00
+      },
+      2: {
+        id: 2,
+        payerId: 1,
+        receiverId: 2,
+        amount: 1.00
+      }
     },
     comments: {
-      1: {},
-      2: {},
-      3: {}
+      1: {
+        creatorId: 2,
+        body: "these are pretty lame gifts, jack",
+        billId: 2
+      }
     },
   },
   ui: {
+    loading: true/false
   },
   errors: {
+    users: [],
+    friends: ["You are already friends"],
+    bills: ["Total bill amount does not match share amount"],
+    payments: []
   },
-  session: {}
+  session: { currentUserId: 1 }
 }
 ```
