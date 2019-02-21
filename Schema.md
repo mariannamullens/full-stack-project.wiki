@@ -21,6 +21,7 @@ Question before I begin: should image URL be a stretch goal, and will I have to 
 | id          | integer  | not null, primary key          |
 | user_id     | integer  | not null, indexed, foreign key |
 | friend_id   | integer  | not null, indexed, foreign key |
+
 Add index to user_id/friend_id combo (compound index!)
 
 ## `bills`
