@@ -1,7 +1,6 @@
 # Database Schema
 
 ## `users`
-Question before I begin: should image URL be a stretch goal, and will I have to host it somewhere else?
 
 | column name     | datatype | details                     |
 |-----------------|----------|-----------------------------|
@@ -10,7 +9,7 @@ Question before I begin: should image URL be a stretch goal, and will I have to 
 | password_digest | string   | not null                    |
 | session_token   | string   | not null, unique, indexed   |
 | name            | string   | not null                    |
-| image_url       | string   | not null, will have default |
+| image_url       | string   | not null |
 | created_at      | datetime | not null                    |
 | updated_at      | datetime | not null                    |
 
