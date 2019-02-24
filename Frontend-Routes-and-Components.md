@@ -17,13 +17,13 @@
     * `FriendsIndex`
       * `FriendsIndexItem`
     * `CreateFriendForm`
-    * `Dashboard`
-      * `DashboardHeader`
-      * `OweIndex`
-        * `OweIndexItem`
-      * `OwedIndex`
-        * `OwedIndexItem`
-    * `RightPanel`
+  * `Dashboard`
+    * `DashboardHeader`
+    * `OweIndex`
+      * `OweIndexItem`
+    * `OwedIndex`
+      * `OwedIndexItem`
+  * `RightPanel`
 
 
 
