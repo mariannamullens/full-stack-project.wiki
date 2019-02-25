@@ -22,4 +22,4 @@ My project will be a [Splitwise](https://secure.splitwise.com) clone - Splitwise
 ### 6) Comments (Due Fri 3/7)
 * User can comment on bills they are are associated with
 
-## 7) Production README (Due Fri 3/7)
+### 7) Production README (Due Fri 3/7)
