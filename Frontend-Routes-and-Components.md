@@ -30,16 +30,18 @@
     * `FriendsIndex`
       * `FriendsIndexItem`
     * `CreateFriendForm`
+  * `MiddlePanel`
     * `FriendHeader`
     * `BillIndex`
       * `BillIndexItem`
   * `RightPanel`
-* `all`
+* `/all`
   * `Header`
   * `LeftNav`
     * `FriendsIndex`
       * `FriendsIndexItem`
     * `CreateFriendForm`
+  * `MiddlePanel`
     * `BillHeader`
     * `BillIndex`
       * `BillIndexItem`
