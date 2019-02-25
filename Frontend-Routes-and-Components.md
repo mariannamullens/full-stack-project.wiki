@@ -25,4 +25,12 @@
       * `OwedIndexItem`
   * `RightPanel`
 * `/friends/:id`
+    * `FriendHeader`
+    * `BillIndex`
+      * `BillIndexItem`
+  * `RightPanel`
 * `all`
+    * `BillHeader`
+    * `BillIndex`
+      * `BillIndexItem`
+  * `RightPanel`
