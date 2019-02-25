@@ -1,3 +1,5 @@
+Note: there are a few modals that I'm not sure how to fold into some of these frontend views. Mostly the Add Bill view on /dashboard, /friends/:id, and /all.
+
 * `Root`
   * `App`
     * Contextual content goes here
