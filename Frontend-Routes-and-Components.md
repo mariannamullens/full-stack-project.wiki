@@ -46,3 +46,14 @@
     * `BillIndex`
       * `BillIndexItem`
   * `RightPanel`
+* `/activity`
+  * `Header`
+  * `LeftNav`
+    * `FriendsIndex`
+      * `FriendsIndexItem`
+    * `CreateFriendForm`
+  * `MiddlePanel`
+    * `ActivityHeader`
+    * `ActivityIndex`
+      * `ActivityIndexItem`
+  * `RightPanel`
