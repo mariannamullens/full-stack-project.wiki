@@ -1,1 +1,1 @@
-My project will be a [Splitwise](https://secure.splitwise.com) clone - Splitwise is an application that allows users to share bills with other users and calculate the amount the owe, and are owed.
+My project will be a [Splitwise](https://secure.splitwise.com) clone - Splitwise is an application that allows users to share bills with other users and calculate the amount they owe, and are owed.
