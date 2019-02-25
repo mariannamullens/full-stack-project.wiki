@@ -3,5 +3,5 @@ Contents:
 * [MVP List](https://github.com/mariannamullens/full-stack-project/wiki/MVP-List)
 * [Schema](https://github.com/mariannamullens/full-stack-project/wiki/Schema)
 * [Sample State](https://github.com/mariannamullens/full-stack-project/wiki/Sample-State)
-* [Frontend Routes and Components]
+* [Frontend Routes and Components](https://github.com/mariannamullens/full-stack-project/wiki/Frontend-Routes-and-Components)
 * [Backend Routes]
