@@ -1,4 +1,6 @@
-Contents:
+Welcome to my Splitwise clone, name TBD.
+
+# Design Documents
 
 * [MVP List](https://github.com/mariannamullens/full-stack-project/wiki/MVP-List)
 * [Database Schema](https://github.com/mariannamullens/full-stack-project/wiki/Schema)
