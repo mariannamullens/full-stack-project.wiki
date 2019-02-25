@@ -1,1 +1,1 @@
-This will be a list of MVPs and proposed deadlines.
+My project will be a [Splitwise](https://secure.splitwise.com) clone - Splitwise is an application that allows users to share bills with other users and calculate the amount the owe, and are owed.
