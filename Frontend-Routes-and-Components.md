@@ -24,6 +24,5 @@
     * `OwedIndex`
       * `OwedIndexItem`
   * `RightPanel`
-
-
-
+* `/friends/:id`
+* `all`
