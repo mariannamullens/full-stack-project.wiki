@@ -14,16 +14,15 @@ My project will be a [Splitwise](https://secure.splitwise.com) clone - Splitwise
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 4) Bills (Due Tue, 3/5)
-* Users can create Bills
+### 4) Bills CRUD (Due Tue, 3/5)
+* Users can create, read, update, and delete bills
 * Users can see the amounts (per friend) they owe and are owed on the Dashboard
-* Users can view Bill detail per friend (friends/:id) and on Bill index page (/all)
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 5) Transaction History (Due Thu, 3/6)
-* Users can view a record of bill creation and bill updates on the activity page
+* Users can view Bill detail per friend (friends/:id) and on Bill index page (/all)
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
