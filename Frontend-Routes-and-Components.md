@@ -48,14 +48,3 @@ Note: there are a few modals that I'm not sure how to fold into some of these fr
     * `BillIndex`
       * `BillIndexItem`
   * `RightPanel`
-* `/activity`
-  * `Header`
-  * `LeftNav`
-    * `FriendsIndex`
-      * `FriendsIndexItem`
-    * `CreateFriendForm`
-  * `MiddlePanel`
-    * `ActivityHeader`
-    * `ActivityIndex`
-      * `ActivityIndexItem`
-  * `RightPanel`
