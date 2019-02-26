@@ -24,4 +24,4 @@ I still need to figure out how I'm going to handle some of my database calls for
 * `POST` `/api/bills` - add bill
 * `DELETE` `/api/bills/:billId` - remove bill
 * `PATCH` `/api/bills/:billId` - update bill
-* `GET` `/api/bills/:billId` - get individual bill information
+* `GET` `/api/bills/:billId` - get individual bill information, include comments
