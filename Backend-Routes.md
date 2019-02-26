@@ -16,4 +16,4 @@
 
 ### `friends`
 * `POST` `/api/friends` - add friend
-* `DELETE` `/api/friends/:friendId`
+* `DELETE` `/api/friends/:friendId` - remove friend
