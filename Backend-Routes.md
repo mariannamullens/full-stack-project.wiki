@@ -1,5 +1,7 @@
 # Backend Routes
 
+I still need to figure out how I'm going to handle some of my database calls for bills!
+
 ## HTML
 
 * `GET` `StaticPagesController#root`
@@ -20,5 +22,6 @@
 
 ### `bills`
 * `POST` `/api/bills` - add bill
-* `DELETE` `/api/friends/:billId` - remove bill
-* `PATCH` `/api/friends/:billId` - update bill
+* `DELETE` `/api/bills/:billId` - remove bill
+* `PATCH` `/api/bills/:billId` - update bill
+* `GET` `/api/bills/:billId` - get individual bill information
