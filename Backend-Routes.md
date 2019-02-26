@@ -6,13 +6,10 @@
 
 ## API Endpoints
 
-### `users`
-* `POST` `/api/users`
-  * Sign Up
-
-* `GET` `/api/users/:userId`
-  * Include bills and friends
-
 ### `session`
 * `POST` `/api/session` - log in
 * `DELETE` `/api/session` - log out
+
+### `users`
+* `POST` `/api/users` - sign Up
+* `GET` `/api/users/:userId` - include bills and friends
