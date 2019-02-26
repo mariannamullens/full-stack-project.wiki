@@ -17,3 +17,8 @@
 ### `friends`
 * `POST` `/api/friends` - add friend
 * `DELETE` `/api/friends/:friendId` - remove friend
+
+### `bills`
+* `POST` `/api/bills` - add bill
+* `DELETE` `/api/friends/:billId` - remove bill
+* `PATCH` `/api/friends/:billId` - update bill
