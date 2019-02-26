@@ -88,6 +88,7 @@
   },
   errors: {
     users: [],
+    session: [],
     friends: ["You are already friends"],
     bills: ["Total bill amount does not match share amount"],
     payments: []
