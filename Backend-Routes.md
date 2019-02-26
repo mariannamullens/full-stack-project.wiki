@@ -11,5 +11,9 @@
 * `DELETE` `/api/session` - log out
 
 ### `users`
-* `POST` `/api/users` - sign Up
+* `POST` `/api/users` - sign up
 * `GET` `/api/users/:userId` - include bills and friends
+
+### `friends`
+* `POST` `/api/friends` - add friend
+* `DELETE` `/api/friends/:friendId`
