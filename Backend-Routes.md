@@ -7,7 +7,11 @@
 ## API Endpoints
 
 ### `users`
-* `POST` `/api/users` - sign up
+* `POST` `/api/users`
+  * Sign Up
+
+* `GET` `/api/users/:userId`
+  * Include bills and friends
 
 ### `session`
 * `POST` `/api/session` - log in
