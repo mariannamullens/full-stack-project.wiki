@@ -22,7 +22,7 @@
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `friend_id`   | integer  | not null, indexed, foreign key |
 
-* Will add index to `user_id`/`friend_id` combo (compound index)
+* Will add index to `user_id`/`friend_id` combo (compound index) and check for uniqueness
 * `user_id` refers to `users` table
 * `friend_id` refers to `users` table
 
