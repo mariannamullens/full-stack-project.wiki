@@ -7,5 +7,4 @@ Welcome to my Splitwise clone, name TBD.
 * [Sample State](https://github.com/mariannamullens/full-stack-project/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/mariannamullens/full-stack-project/wiki/Frontend-Routes-and-Components)
 * [Backend Routes](https://github.com/mariannamullens/full-stack-project/wiki/Backend-Routes)
-* [Live Site](https://www.omfgdogs.com/)
-  * Change link because dogs.
+* [Live Site](https://chitwise.herokuapp.com)
