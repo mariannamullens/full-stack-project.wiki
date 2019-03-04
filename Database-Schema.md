@@ -35,7 +35,7 @@ As a starting point, will only allow one user to be the original payer of the bi
 | `creator_id`  | integer  | not null, indexed, foreign key |
 | `description` | string   | not null                       |
 | `image`      | string   |                                |
-| `note`        | string   |                                |
+| `note`        | text   |                                |
 | `payer_id` | integer | not null, indexed, foreign key |
 | `amount` | decimal | not null |
 
