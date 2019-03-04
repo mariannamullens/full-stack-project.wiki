@@ -52,6 +52,7 @@ Amount a user owes for a bill.
 | `bill_id`     | integer  | not null, indexed, foreign key |
 | `amount`      | decimal    | not null                       |
 
+* Will add index to `user_id`/`bill_id` combo (compound index) and check for uniqueness
 * `user_id` refers to `users` table
 * `bill_id` refers to `bills` table
 
