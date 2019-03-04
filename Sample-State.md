@@ -93,6 +93,10 @@
     bills: ["Total bill amount does not match share amount"],
     payments: []
   },
-  session: { currentUserId: 1 }
+  session: { currentUserId: 1 },
+  balances: {
+    2: { owe: 7.50, owed: 0 },
+    3: { owe: 0, owed: 0 }
+ }
 }
 ```
