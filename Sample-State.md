@@ -95,7 +95,7 @@
   },
   session: { currentUserId: 1 },
   balanceAggregates: {
-    owe: { 2: { id: 2, amount: 7.50 }},
+    owe: { 2: { user_id: 2, amount: 7.50 }},
     owed: {}
  }
 }
