@@ -94,9 +94,9 @@
     payments: []
   },
   session: { currentUserId: 1 },
-  balances: {
-    2: { owe: 7.50, owed: 0 },
-    3: { owe: 0, owed: 0 }
+  balanceAggregates: {
+    owe: { 2: { id: 2, amount: 7.50 }},
+    owed: {}
  }
 }
 ```
